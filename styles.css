@@ -1,0 +1,35 @@
+body {
+    background-color: #e8f5e9; /* Light green background */
+    font-family: Comic Sans MS, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+/* index */
+img {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+button {
+    margin-top: 30px;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: #81c784; /* Green button */
+    border: none;
+    border-radius: 10px;
+}
+
+/* Fade effect */
+.fade {
+    transition: opacity 0.5s ease;
+}
+.fade-in {
+    opacity: 1;
+}
+.fade-out {
+    opacity: 0;
+}
